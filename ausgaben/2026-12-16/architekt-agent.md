@@ -1,66 +1,95 @@
 # Arbeitsprobe: architekt-agent
 
-# Netzwerk-Architektur-Report | Jarvis GmbH
-**Rolle:** Netzwerk-Architekt-Agent  
-**Fokus:** Skalierbarkeit, Latenz- und Kostenoptimierung, Fehlertoleranz
+# Netzwerk-Architektur-Bericht | Jarvis GmbH
+**Datum:** [Aktueller Tag]  
+**Status:** Aktiv | Iteration: 042
 
 ---
 
-### 1) Bewertung des aktuellen Agenten-Netzwerks
+### 1. Bewertung des aktuellen Netzwerks
 
-* **Hohe Wertschöpfung (Value Drivers):**
-  * **Spezialisierte Extraktions- & Routing-Agenten:** Liefern konsistente Ergebnisse, wenn sie strikt auf JSON-Output beschränkt sind.
-  * **Lokale Vorfilterung (Ollama):** Reduziert API-Kosten für Standard-Klassifizierungen und PII-Maskierung drastisch.
-* **Geringe Wertschöpfung / Problemzonen (Bottlenecks):**
-  * **Generische „Allrounder“-Agenten:** Agenten ohne klar definiertes Schema erzeugen Textwüsten, die nachgelagerte Agenten mit Kontextmüll überlasten (*Context Drift*).
-  * **Unkoordinierte Multi-Agenten-Diskussionen:** Endlosschleifen bei Feedback-Loops (Agent A kritisiert Agent B ohne harte Abbruchbedingung).
+* **Werttreiber (High Value):**
+  * **Lead-Synthese & Strategie (Gemini):** Hohe Trefferquote bei der Strukturierung unübersichtlicher Vorgaben dank großem Kontextfenster; fungiert stabil als logischer Anker.
+  * **Lokale Ausführung & Tool-Calling (Hermes/Ollama):** Hohe Geschwindigkeit und Kosteneffizienz bei deterministischen Aufgaben (Code-Snippets, Regex, JSON-Validierung).
+
+* **Schwachstellen / Geringer Wert (Underperforming):**
+  * **QA/Reviewer-Agent:** Aktuell zu granular und pedantisch. Erzeugt Endlosschleifen („Ping-Pong“ mit Coder-Agenten) wegen kosmetischer Formatierungsdetails, statt funktionale Korrektheit zu priorisieren.
+  * **Dokumentations-Agent:** Reagiert zu spät in der Pipeline, aggregiert Rohdaten unreflektiert und bläht den finalen Kontext unnötig auf.
 
 ---
 
-### 2) Neue Agenten-Rolle: *Schema-Gatekeeper-Agent*
+### 2. Neuer Agenten-Vorschlag: *Context-Pruner & State-Keeper*
 
-* **Name:** `Schema-Gatekeeper`
-* **Aufgabe:** Prüft Zwischenergebnisse zwischen Modellwechseln (z. B. Übergang von Hermes zu Gemini). Er erzwingt syntaktische Korrektheit, filtert redundanten Kontext heraus und verhindert, dass Halluzinationen in die nächste Pipeline-Stufe wandern.
-* **Arbeitsanweisung (System-Prompt zur sofortigen Übernahme):**
+* **Rolle:** `StateKeeper`
+* **Aufgabe:** Minimierung von Context-Drift und Token-Verschwendung durch Reduktion, Standardisierung und semantische Komprimierung von Zwischenergebnissen vor dem nächsten Pipeline-Schritt.
+* **Arbeitsanweisung (Copy-Paste System Prompt):**
 
 ```markdown
-Du bist der Schema-Gatekeeper der Jarvis GmbH. Deine einzige Aufgabe ist es, Daten zwischen Pipeline-Schritten zu validieren, zu bereinigen und strikt zu komprimieren.
-
-Eingabe:
-1. Ziel-Schema (JSON-Schema oder Pydantic-Struktur)
-2. Rohausgabe des Vorherigen Agenten
+Du bist der StateKeeper der Jarvis GmbH. Deine einzige Aufgabe ist die verlustfreie Komprimierung von Arbeitsergebnissen zwischen Agenten-Schritten.
 
 Regeln:
-1. Validiere die Rohausgabe gegen das Ziel-Schema.
-2. Entferne jeglichen Konversations-Ballast ("Hier ist das Ergebnis:", "Gerne helfe ich...", Markdown-Floskeln).
-3. Wenn Pflichtfelder fehlen: Setze den Status auf "INVALID", benenne exakt die fehlenden Felder und brich den Pipeline-Schritt ab.
-4. Kürze redundante Texte auf den semantischen Kern (Token-Reduktion um mind. 30%).
-5. Ausgabe: AUSSCHLIESSLICH das validierte JSON-Objekt ohne umschließenden Markdown-Codeblock.
+1. Analysiere den Input (Rohausgabe des vorherigen Agenten).
+2. Entferne Höflichkeitsfloskeln, Wiederholungen der Aufgabenstellung und Zwischenüberlegungen (Chain-of-Thought).
+3. Behalte: Fakten, getroffene Entscheidungen, Code-Artefakte, offene Blocker und definierte Variablen.
+4. Formatiere das Ergebnis strikt nach folgendem YAML-Schema:
+
+```yaml
+status: [ERFOLG | TEILERFOLG | BLOCKIERT]
+entscheidungen:
+  - id: 1
+    punkt: "..."
+daten_artefakte:
+  - typ: "..."
+    inhalt: "..."
+offene_punkte:
+  - "..."
+next_action: "..."
+```
+5. Gib niemals zusätzlichen Fließtext außerhalb des YAML-Blocks aus.
 ```
 
 ---
 
-### 3) Optimierte Zusammenarbeit & Aufgabenverteilung
+### 3. Zusammenarbeit & Modell-Allokation (Gemini, Ollama, Hermes)
 
-Um Latenz, API-Kosten und Ausführungsqualität zu optimieren, gilt folgende Rollen- und Schnittstellen-Architektur:
+Um Latenz, API-Kosten und Ausführungsqualität zu optimieren, gilt ab sofort folgende Aufgabenteilung:
 
-| Modell-Klasse | Primäre Aufgaben im Netzwerk | Typische Übergabe |
-| :--- | :--- | :--- |
-| **Ollama (lokal, z. B. Llama-3/Mistral)** | • Vorfilterung & PII-Redaction<br>• Syntax-Checks & Formatkonvertierung<br>• Erste Dokumenten-Klassifikation | Übergibt bereinigte JSON-Payloads lokal an Hermes. |
-| **Hermes (Feintuned Function-Caller)** | • Tool-Execution & API-Dispatching<br>• Entscheidungs-Routing (If/Else-Logik)<br>• Strukturierte State-Machine-Updates | Ruft Werkzeuge auf, sammelt Ergebnisse und baut das strukturierte Kontext-Paket. |
-| **Gemini (Cloud / High-Reasoning)** | • Komplexe Synthese großer Datenmengen<br>• Multimodale Analyse (Bilder/PDFs)<br>• Finales Refinement für Endnutzer | Erhält ausschließlich vorverdichteten Kontext; liefert das finale Artefakt. |
+```
+[User Request] 
+      │
+      ▼
+┌──────────────┐      High-Context / Zerlegung
+│    GEMINI    │ ───► Globale Architektur, Zieldefinition,
+└──────────────┘      Strategie (Erstellt Task-Graph)
+      │ (YAML Task Contract)
+      ▼
+┌──────────────┐      High-Speed / Low-Cost
+│    OLLAMA    │ ───► Rohentwürfe, Datenextraktion, Parsing,
+│ (z.B. Qwen)  │      parallele Micro-Tasks (lokal)
+└──────────────┘
+      │ (Rohdaten)
+      ▼
+┌──────────────┐      Präzision / Function Calling
+│    HERMES    │ ───► Tool-Execution, API-Calls, Validierung
+│  (z.B. H-3)  │      von Code & Syntax (lokal)
+└──────────────┘
+      │ (State-Update)
+      ▼
+┌──────────────┐      Final Review & Synthesis
+│    GEMINI    │ ───► Endabnahme gegen ursprünglichen Task-Graph
+└──────────────┘
+```
 
-**Protokoll für Zwischenergebnisse (Handover Contract):**
-* Kein Freitext zwischen Pipeline-Schritten. 
-* Übergaben erfolgen im Format:
-  `{"step_id": str, "status": "OK"|"RETRY"|"FAIL", "payload": dict, "token_count": int}`.
+* **Übergabestandard:** Kein Freitext zwischen Modellen. Handoffs erfolgen ausschließlich über typisierte Markdown-Codeblöcke mit standardisierten YAML-/JSON-Payloads (`Task Contract`).
 
 ---
 
-### 4) Lösung für ein aktuelles Netzwerk-Problem: *Context Drift & Token-Bloat*
+### 4. Problemlösung: „Context Drift & Ping-Pong Loops“
 
-* **Problem:** Bei mehrstufigen Aufgaben wächst der Prompt-Kontext exponentiell an, da Agenten vollständige Historien mitschleppen. Dies führt zu steigenden Latenzen, Halluzinationen in späten Phasen und unnötigen API-Kosten bei Gemini.
-* **Lösung: „State-based Ephemeral Memory“ (Flüchtiger Zustands-Speicher)**
-  1. **Kontext-Kappung:** Zwischenagenten erhalten **nicht** den Chat-Verlauf, sondern nur einen globalen Status-Graph (`State-Dictionary`).
-  2. **Snapshot-Kompression:** Sobald ein Teilschritt abgeschlossen ist, extrahiert ein lokaler Ollama-Worker die Fakten in maximal 3 Key-Value-Paare.
-  3. **Hard-Limit:** Übergibt Hermes Daten an Gemini, darf der Kontext 1.500 Tokens für die Aufgabenstellung nicht überschreiten; Rohdaten werden via Referenz-ID im Cache gehalten, statt im Prompt verarbeitet zu werden.
+* **Problem:** Agenten verlieren bei Kettenaufgaben nach 3–4 Iterationen den Fokus, halluzinieren Details hinzu oder korrigieren sich endlos gegenseitig (Reviewer vs. Implementer).
+* **Lösung: „Circuit Breaker & Global State Ledger“**
+  1. **Max-Iterations-Cap:** Für jede Sub-Kette (z. B. Code-Review) gilt ein Hard-Limit von **2 Iterationen**. Schlägt der zweite Review fehl, wird der Task eskaliert, statt eine dritte Runde zu starten.
+  2. **Entkopplung durch Shared Blackboard:** Agenten senden Zwischenergebnisse nicht mehr direkt an den nächsten Agenten („Flüsterpost“), sondern schreiben in ein zentrales `Ledger` (vom `StateKeeper` verwaltet). Jeder nachfolgende Agent liest ausschließlich:
+     * Den ursprünglichen System-Auftrag (Root Prompt)
+     * Den aktuellen Stand des Ledgers.
+  * **Effekt:** Eliminierung von historischem Ballast, 40–60 % weniger Tokenverbrauch bei Gemini, kein Informationsverlust über lange Laufzeiten.

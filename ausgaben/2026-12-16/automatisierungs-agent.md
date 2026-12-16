@@ -1,128 +1,123 @@
 # Arbeitsprobe: automatisierungs-agent
 
-# Angebots- und Leistungspaket: Workflow-Automatisierung für KMU
-**Jarvis GmbH – Ihr Partner für autonome Unternehmensprozesse**
+# JARVIS GmbH | Enterprise Workflow Automation
+**Verkaufs- und Implementierungspaket: KI-Agenten-Netzwerk für KMU**
 
 ---
 
-## 1. One-Pager: Jarvis Agenten-Netzwerk für Ihr Unternehmen
+## TEIL 1: One-Pager
+### *„Das Jarvis Agenten-Netzwerk für Ihr Unternehmen“*
+**Schluss mit manuellen Routineaufgaben. Skalieren Sie Ihr operatives Geschäft ohne zusätzlichen Personalaufwand.**
 
-### Mehr Output. Weniger Routine. Skalieren ohne linearen Personalaufbau.
+#### Die Herausforderung im Mittelstand
+Fachkräftemangel, steigender Kostendruck und Mitarbeiter, die bis zu 40 % ihrer Arbeitszeit mit Dateneingabe, E-Mail-Sortierung und Standardanfragen verbringen: Herkömmliche Software stößt an Grenzen, wenn Daten unstrukturiert (PDFs, Freitext-Mails, Chats) vorliegen.
 
-Kleine und mittelständische Unternehmen verlieren täglich wertvolle Fachkraft-Stunden an repetitive Schnittstellen-Aufgaben: E-Mails abtippen, Belege manuell prüfen, Daten zwischen CRM und ERP synchronisieren. 
+#### Die Lösung: Das Jarvis Agenten-Netzwerk
+Wir integrieren spezialisierte KI-Agenten direkt in Ihre bestehende Systemlandschaft (ERP, CRM, E-Mail). Unsere Agenten arbeiten wie digitale Sachbearbeiter: Sie verstehen Kontext, treffen regelbasierte Entscheidungen, extrahieren Daten fehlerfrei und arbeiten 24/7 – eigenständig oder in Abstimmung mit Ihrem Team (*Human-in-the-Loop*).
 
-Das **Jarvis Agenten-Netzwerk** schließt diese Lücken. Wir entwickeln maßgeschneiderte, KI-gestützte Software-Agenten, die sich nahtlos in Ihre bestehende Systemlandschaft (z. B. Datev, HubSpot, Salesforce, Microsoft 365, Lexware) einfügen. Das Ergebnis: Ihre Mitarbeiter konzentrieren sich auf Wertschöpfung und Kundenkontakt – Jarvis übernimmt die Routine.
+#### Ihr messbarer Nutzen
+* **Bis zu 70 % schnellere Durchlaufzeiten:** Vorgänge werden binnen Minuten statt Tagen abgewickelt.
+* **Kapazitätsgewinn:** Ihr Team gewinnt pro Kopf 5–10 Stunden pro Woche für wertschöpfende Kernaufgaben zurück.
+* **Fehlerrate gegen 0 %:** Automatisierte Plausibilitätsprüfungen eliminieren manuelle Übertragungsfehler.
+* **Kein Systemwechsel:** Wir docken an Ihre bestehenden Tools an (Microsoft 365, DATEV, Salesforce, HubSpot, SAP etc.).
 
 ---
 
-### Der 4-Schritte-Ablauf zur Live-Automatisierung
+### Der Weg zur Implementierung (In 4 Schritten live)
 
 ```
-[1. Prozess-Audit] ──> [2. Prototyping] ──> [3. Integration] ──> [4. Managed Run]
-  (Tag 1 bis 5)          (Woche 2)            (Woche 3-4)          (Fortlaufend)
+[1. Potenzial-Audit] ➔ [2. Prototyping] ➔ [3. Rollout & Test] ➔ [4. Managed Service]
+     (Woche 1)             (Woche 2-3)           (Woche 4)          (Laufend)
 ```
 
-1. **Prozess- & Potenzial-Audit (Tag 1–5):** Identifikation der Prozesse mit dem höchsten ROI. Definition von Triggern, Schnittstellen und Sicherheitsrichtlinien.
-2. **Prototyping & Validierung (Woche 2):** Erstellung eines MVP-Agenten im Testsystem. Feinschliff von Prompting, Logik und Datenextraktion mit Ihren Echtdaten.
-3. **Integration & Human-in-the-Loop (Woche 3–4):** Vollständige Anbindung an Produktivsysteme inklusive definierter Freigabeschritte (*Human-in-the-Loop* für volle Kontrolle).
-4. **Go-Live & Managed Operations:** Übergabe in den Live-Betrieb mit kontinuierlichem Monitoring, Fehler-Abfangroutinen und Performance-Tracking.
+1. **Potenzial-Audit (Tag 1–5):** Identifikation des Workflows mit dem höchsten Hebel (ROI).
+2. **Prototyping & Anbindung (Woche 2–3):** Konfiguration der Agenten und Schnittstellen-Integration in gesicherter Testumgebung.
+3. **Rollout & Enablement (Woche 4):** Go-Live, Feinschliff mit Echtdaten und Schulung Ihres Teams.
+4. **Managed Operations (Laufend):** Monitoring, Wartung, laufende Modelloptimierung und Support.
 
 ---
 
-### Transparentes Preismodell
+### Investitionsübersicht
 
-| Leistungsphase | Investition | Umfang & Leistungen |
-| :--- | :--- | :--- |
-| **Setup & Implementierung** | **2.000 – 10.000 €** *(einmalig)* | • Prozess-Design & Architektur<br>• API-Anbindungen & Middleware-Setup<br>• KI-Prompt-Engineering & Testläufe<br>• Mitarbeiter-Einweisung & Dokumentation<br>*(Staffelung nach Komplexität & Schnittstellenanzahl)* |
-| **Managed Operations & Wartung** | **300 – 1.000 €** *(monatlich)* | • 24/7 API- & Workflow-Monitoring<br>• Laufende Prompt-Optimierung & Modell-Updates<br>• Fehler-Behebung bei Drittanbieter-API-Änderungen<br>• Monatlicher ROI- & Durchsatz-Report<br>• Vorrangiger Support-SLA |
+Transparente Festpreise – modular skalierbar je nach Komplexität und Systemanzahl.
 
-*Hinweis: Verbrauchsbasierte Drittanbieterkosten (z. B. LLM-Token bei OpenAI/Anthropic oder Plattformen wie Make/n8n) werden transparent und ohne Aufschlag direkt über Ihre Accounts abgerechnet (i. d. R. < 50 €/Monat für typische KMU-Volumina).*
+| Stufe | Einmaliges Setup | Laufende Wartung & Betrieb | Geeignet für |
+| :--- | :--- | :--- | :--- |
+| **Kompakt** | **2.000 € – 3.500 €** | **300 € / Monat** | 1 klar definierter Einzel-Workflow (z. B. Support-Triage), Standard-APIs. |
+| **Advanced** | **4.000 € – 6.500 €** | **500 € – 700 € / Monat** | 2–3 vernetzte Workflows (z. B. Rechnungsprüfung inkl. ERP-Abgleich), Custom Logic. |
+| **Full Engine** | **7.000 € – 10.000 €** | **800 € – 1.000 € / Monat** | Tief integriertes Multi-Agenten-System, komplexe Legacy-Schnittstellen, Prio-SLA. |
 
----
-
-## 2. Drei standardisierte Automatisierungs-Bausteine
-
-### Baustein A: Intelligenter Angebotseingang & Lead-Qualifizierung
-* **Problem:** Eingehende Anfragen über Kontaktformulare oder E-Mail enthalten unvollständige Daten; Vertriebsmitarbeiter verbringen bis zu 30 Minuten pro Lead mit Recherche und ERP-Erfassung.
-* **Ablauf & Logik:**
-  1. **Trigger:** Neue Anfrage via Webhook (E-Mail, Webformular, WhatsApp Business).
-  2. **KI-Analyse:** Ein Agent prüft Vollständigkeit, klassifiziert das Auftragspotenzial und extrahiert Entitäten (Name, Budget, Zeitrahmen, Spezifikationen).
-  3. **Anreicherung:** Automatischer Abgleich mit internen Daten (z. B. CRM-Historie) und Web-Recherche (z. B. Impressum/Unternehmensgröße).
-  4. **Aktion:** Erstellung des Leads im CRM, Vorbereitung eines maßgeschneiderten Angebotsentwurfs als E-Mail-Draft.
-  5. **Menschliche Freigabe:** Vertriebler prüft den Entwurf mit einem Klick und versendet.
-* **Messbarer Nutzen:** Reaktionszeit sinkt von 24 Stunden auf unter 3 Minuten; bis zu 80 % Zeiteinsparung im Vertriebs-Innendienst.
+*Inklusive in der Wartung: API-Monitoring, prompt-technische Nachjustierung bei Modelländerungen, Fehlerbehebung, Token-/Infrastruktur-Management bis zum vereinbarten Volumen.*
 
 ---
 
-### Baustein B: KI-gestützte Eingangsrechnungs-Vorprüfung & ERP-Matching
-* **Problem:** Lieferantenrechnungen treffen unstrukturiert als PDF ein, müssen manuell abgetippt, rechnerisch geprüft und Bestellungen zugeordnet werden.
-* **Ablauf & Logik:**
-  1. **Trigger:** E-Mail-Eingang unter `rechnung@unternehmen.de`.
-  2. **Vision- & LLM-Extraktion:** Auslesen aller Pflichtangaben nach § 14 UStG (USt-ID, Rechnungsnummer, IBAN, Einzelposten, Steuersätze).
-  3. **3-Wege-Abgleich (3-Way-Matching):** Automatischer Vergleich der Positionen mit hinterlegten Bestellscheinen und Lieferscheinen im ERP/Warenwirtschaftssystem.
-  4. **Plausibilitätsprüfung:** Prüfung auf Duplikate, Rechenfehler und geänderte Bankverbindungen (Betrugsschutz).
-  5. **Aktion:** Vorkontierung und Übergabe des Datensatzes samt PDF an Buchhaltungssysteme (z. B. DATEV Unternehmen online). Bei Unstimmigkeiten: Ping im Team-Chat (Slack/Teams).
-* **Messbarer Nutzen:** Buchhaltungsaufwand pro Beleg sinkt von ~8 Minuten auf < 45 Sekunden; Vermeidung von Skonto-Verlusten durch Liegezeiten.
+## TEIL 2: Die 3 Kern-Bausteine
+
+Hier sind drei praxiserprobte Module, die typischerweise den schnellsten Return on Investment (ROI) liefern:
+
+### Baustein A: Intelligenter Angebotseingang & Lead-Routing (Sales-Agent)
+* **Problem:** Anfragen treffen unstrukturiert über Kontaktformulare, Ausschreibungsportale oder Sammel-Postfächer ein. Die manuelle Vorqualifizierung bindet Senior-Vertriebler und verzögert die Erst-Reaktionszeit.
+* **Funktionsweise:** 
+  1. Der Jarvis-Agent überwacht den Posteingang (`anfrage@...`).
+  2. Eingehende E-Mails und Anhänge (z. B. Leistungsverzeichnisse, Ausschreibungs-PDFs) werden analysiert.
+  3. Relevante Stammdaten (Budget, Branche, Bedarfe, Fristen) werden extrahiert und im CRM (z. B. HubSpot, Salesforce, Pipedrive) angelegt.
+  4. Die Anfrage wird nach Dringlichkeit/Deal-Größe bewertet und dem passenden Vertriebsmitarbeiter zugewiesen – inklusive eines vorformulierten Antwortentwurfs.
+* **Ergebnis:** Reaktionszeit unter 5 Minuten; Erhöhung der Abschlussquote um messbare 15–20 %.
+
+### Baustein B: Autonome Rechnungs-Vorprüfung & ERP-Transfer (Finance-Agent)
+* **Problem:** Eingangsrechnungen müssen manuell geöffnet, mit Bestellungen abgeglichen, kontiert und im Buchhaltungssystem abgetippt werden.
+* **Funktionsweise:**
+  1. Extraktion von Rechnungs-PDFs aus E-Mails oder Netzlaufwerken.
+  2. OCR- und LLM-gestützte Extraktion von Rechnungsnummer, Datum, IBAN, Einzelpositionen und Steuersätzen.
+  3. Automatischer Abgleich: Stimmt die IBAN mit den Lieferantenstammdaten überein? Stimmt die Rechnungssumme mit der freigegebenen Bestellung überein?
+  4. Bei 100 % Match: Automatische Vorbereitung der Buchungszeile (DATEV/Lexware/SAP) und Statusmeldung an die Buchhaltung. Bei Unstimmigkeiten: Eskalation an den Sachbearbeiter mit Markierung der Abweichung.
+* **Ergebnis:** Reduzierung des manuellen Prüfaufwands um 85 %; Skonto-Verluste sinken auf null.
+
+### Baustein C: 24/7 Support-Triage & Intent-Routing (Service-Agent)
+* **Problem:** Das Support-Postfach quillt über mit einer Mischung aus trivialen Statusfragen („Wo ist meine Sendung?“), Reklamationen und technischen Notfällen.
+* **Funktionsweise:**
+  1. Der Agent scannt eintreffende Support-Tickets/Mails auf Tonalität (Sentiment) und Intent (Absicht).
+  2. **Level 1 (Standard):** Häufige Standardanfragen beantwortet der Agent sofort auf Basis Ihrer internen Wissensdatenbank (FAQ/Wiki) – personalisiert und professionell.
+  3. **Level 2 (Komplex):** Reklamationen oder Kündigungsdrohungen werden mit Prio 1 markiert, zusammengefasst und direkt der Teamleitung vorgelegt.
+  4. Ticket-Status und Historie werden im Helpdesk (z. B. Zendesk, Freshdesk, Jira) synchronisiert.
+* **Ergebnis:** 30–50 % der Standard-Tickets werden ohne menschliches Zutun gelöst; keine Fristversäumnisse bei kritischen Kunden.
 
 ---
 
-### Baustein C: Support-Triage & Ticket-Autopilot
-* **Problem:** Support-Postfächer sind unübersichtlich; Standardanfragen („Wo bleibt meine Sendung?“) blockieren Kapazitäten für kritische Eskalationen.
-* **Ablauf & Logik:**
-  1. **Trigger:** Neues Support-Ticket oder E-Mail an den Kundendienst.
-  2. **Intent- & Sentiment-Erkennung:** Klassifizierung nach Dringlichkeit (z. B. verärgerter A-Kunde vs. allgemeine Preisanfrage) und Kategorie (Technik, Billing, Logistik).
-  3. **Wissensabfrage (RAG):** Der Agent durchsucht Unternehmens-FAQs, Handbücher und ERP-Statusdaten in Echtzeit.
-  4. **Aktion:** 
-     * *Standardfälle:* Direkte, personalisierte Beantwortung und Schließen des Tickets (z. B. Sendungsstatus, FAQ-Auskünfte).
-     * *Komplexe Fälle:* Automatisches Zuweisen an den zuständigen Spezialisten inklusive vorbereiteter Lösungsvorschläge und Zusammenfassung im internen Kommentarfeld.
-* **Messbarer Nutzen:** Sofortige Bearbeitung von bis zu 45 % des First-Level-Volumens ohne Personalaufwand; drastisch sinkende First-Response-Time.
+## TEIL 3: Einwandbehandlung (Objection Handling)
+
+| Einwand des Kunden | Antwortstrategie & Formulierung |
+| :--- | :--- |
+| **„Wie steht es um Datenschutz und DSGVO?“** | *„Volle Konformität ist unser Fundament. Wir verarbeiten Daten standardmäßig über nach ISO 27001 zertifizierte Server innerhalb der EU (z. B. Frankfurt). Wir nutzen Unternehmensverträge mit strikten Zero-Data-Retention-Klauseln – das bedeutet: Ihre Unternehmens- und Kundendaten werden **niemals** zum Training von KI-Modellen Dritter verwendet. Auf Wunsch integrieren wir auch komplett lokale Open-Source-Modelle auf Ihren Servern.“* |
+| **„Können wir uns darauf verlassen, dass die KI nicht halluziniert / Fehler macht?“** | *„Deshalb bauen wir keine Spielereien, sondern deterministische Workflows mit dem **Human-in-the-Loop-Prinzip**. Bei kritischen Schritten (z. B. Freigabe von Zahlungen, finaler Versand an Premiumkunden) trifft die KI keine Letztentscheidung, sondern liefert Ihrem Mitarbeiter eine vorkuratierte Entscheidungsgrundlage. Der Mensch behält die Kontrolle, spart sich aber 90 % der Vorarbeit.“* |
+| **„Unsere IT ist veraltet / Wir haben keine modernen APIs.“** | *„Genau hier liegt die Stärke unseres Ansatzes. Moderne Agenten können auch mit Schnittstellen arbeiten, die älter sind: Wir nutzen standardisierte E-Mail-Parser, Webhooks, SFTP-Uploads oder bei Bedarf automatisierte Benutzeroberflächen-Interaktionen (RPA). Sie müssen Ihre funktionierende IT nicht wegwerfen, um von KI zu profitieren.“* |
+| **„Das Setup-Budget von bis zu 10.000 € ist aktuell nicht darstellbar.“** | *„Lassen Sie uns mit unserem Kompakt-Paket für 2.000–3.500 € und einem einzigen, hochvolumigen Schmerzpunkt starten (z. B. Eingangsrechnungen). Wenn Ihr Team dadurch monatlich 30 Stunden à 50 € interner Stundensatz einspart, hat sich das Projekt bereits nach 2 bis 3 Monaten voll amortisiert. Die Einsparung refinanziert dann die nächsten Ausbaustufen.“* |
 
 ---
 
-## 3. Häufige Einwände und wie wir ihnen begegnen
+## TEIL 4: Kickoff-Checkliste
 
-### Einwand 1: „Wie sieht es mit Datenschutz und der DSGVO aus?“
-> **Antwort:**  
-> Datenschutz hat bei uns oberste Priorität. Wir setzen auf DSGVO-konforme Infrastrukturen mit Serverstandorten in der EU (z. B. Microsoft Azure Frankfurt oder dedizierte Hosting-Partner). Personenbezogene Daten werden entweder lokal anonymisiert/pseudonymisiert, bevor sie verarbeitet werden, oder es kommen ausschließlich Anbieter mit striktem Zero-Data-Retention-Abkommen zum Einsatz (Daten werden **nicht** zum Trainieren öffentlicher KI-Modelle genutzt). Auf Wunsch implementieren wir On-Premise-Lösungen mit Open-Source-Modellen auf Ihrer eigenen Hardware.
-
----
-
-### Einwand 2: „Was passiert, wenn eine Schnittstelle geändert wird oder die KI ausfällt?“
-> **Antwort:**  
-> Genau dafür gibt es unser monatliches Managed-Operations-Paket (300–1.000 €/Monat). Workflows werden proaktiv überwacht. Ändert ein Dienstleister seine API oder tritt ein unerwarteter Fehler auf, greift sofort ein *Fallback-Mechanismus*: Der Workflow stoppt isoliert, leitet den Fall zur manuellen Bearbeitung weiter und alarmiert unsere Techniker. Ihr Betrieb läuft unterbrechungsfrei weiter, während wir den Konnektor anpassen.
-
----
-
-### Einwand 3: „Unsere Prozesse sind viel zu individuell und nirgends sauber dokumentiert.“
-> **Antwort:**  
-> Das ist der Normalzustand im Mittelstand und kein Hindernis. Unsere Einstiegsphase beginnt genau dort: Wir verlangen keine 100-seitigen Handbücher. In einem strukturierten 90-Minuten-Interview mit Ihren Mitarbeitern erfassen wir den tatsächlichen „Happy Path“ und typische Ausnahmen. Die KI ist im Gegensatz zu starren Legacy-Skripten flexibel genug, mit unvollständigen oder leicht variierenden Datenformaten souverän umzugehen.
-
----
-
-### Einwand 4: „Können wir der KI vertrauen, oder 'halluziniert' sie falsche Daten an Kunden?“
-> **Antwort:**  
-> Wir implementieren das Prinzip **Human-in-the-Loop** und strikt deterministische Validierungsstufen. Bei kritischen Vorgängen (z. B. Geldtransfers, finale Angebotsfreigaben) trifft die KI keine autonomen Letztentscheidungen, sondern bereitet diese nur vor. Zudem binden wir LLMs über RAG (*Retrieval Augmented Generation*) an Ihre verifizierten Datenbanken an: Die KI darf ausschließlich auf Basis hinterlegter Dokumente antworten; fehlt die Information, verweist sie verlässlich auf einen menschlichen Mitarbeiter.
-
----
-
-## 4. Kickoff-Checkliste für Neukunden
-
-Bereiten Sie diese Punkte bis zum initialen Kickoff-Workshop vor, um eine Umsetzung innerhalb von 14 Tagen zu garantieren:
+*Sobald diese Checkliste zu 80 % ausgefüllt ist, startet die Jarvis GmbH mit der technischen Umsetzung.*
 
 ### 1. Organisatorisches & Stakeholder
-- [ ] **Single Point of Contact (SPOC):** Benennung eines internen Projektverantwortlichen mit Entscheidungsbefugnis.
-- [ ] **Prozess-Experte:** Bereitstellung eines Mitarbeiters für ein 60-minütiges Detail-Interview, der den Prozess operativ tagtäglich ausführt.
+- [ ] **Projekt-Sponsor:** Entscheidungsträger für Budget und Abnahme benannt.
+- [ ] **Operativer Product Owner:** Fachansprechpartner für Rückfragen zu Prozessdetails (z. B. Leitung Buchhaltung oder Support).
+- [ ] **IT-Kontakt:** Ansprechpartner für Freigaben, API-Keys und Zugriffsrechte.
 
-### 2. Systemzugänge & Schnittstellen
-- [ ] **System-Inventar:** Auflistung der betroffenen Tools (z. B. Microsoft 365, HubSpot, DATEV, ERP-System).
-- [ ] **Admin-Kontakte:** Klärung, wer im Haus oder extern (IT-Dienstleister) API-Schlüssel oder Service-Accounts anlegen kann.
-- [ ] **Test-Accounts / Sandbox:** Falls vorhanden: Zugang zu einer Staging- oder Testumgebung (ansonsten definieren wir Testdatensätze im Produktivsystem).
+### 2. Prozess-Definition & Datenbasis
+- [ ] **Fokus-Prozess definiert:** Welcher der 3 Bausteine wird zuerst umgesetzt?
+- [ ] **Beispieldaten vorhanden:** 
+  - [ ] Mindestens 20–50 anonymisierte Beispielfälle (z. B. vergangene Kunden-Mails, typische Rechnungs-PDFs).
+  - [ ] Mindestens 3–5 „Edge Cases“ (Sonderfälle, bei denen der Prozess in der Vergangenheit gescheitert ist).
+- [ ] **Wissensbasis / Dokumentation:** Zugriff auf vorhandene Richtlinien, FAQs, Textbausteine oder Freigabematrizen.
 
-### 3. Echtdaten & Dokumentation
-- [ ] **Historische Beispieldaten:** Bereitstellung von 10–20 realen Beispielfällen aus der Praxis (z. B. anonymisierte Rechnungen, E-Mail-Anfragen, Ticketverläufe).
-- [ ] **Extrembeispiele (Edge Cases):** 3–5 Beispiele für fehlerhafte, unvollständige oder besonders schwierige Fälle.
-- [ ] **Vorhandene Leitfäden:** Relevante FAQs, Textbausteine oder Arbeitsanweisungen als PDF/Textdatei.
+### 3. Technische Zugänge & System-Readiness
+- [ ] **E-Mail-Routing:** Test-Postfach oder Weiterleitungsregel eingerichtet (z. B. `jarvis-test@ihre-domain.de`).
+- [ ] **API-Zugänge / Sandbox:**
+  - [ ] Lese-/Schreibberechtigung für das Zielsystem (CRM, ERP, Ticketing).
+  - [ ] Idealerweise Zugang zu einem Staging-/Test-Mandanten (zur Vermeidung von Tests im Produktivsystem).
+- [ ] **Whitelisting:** Freigabe von IP-Adressen bzw. Webhook-Endpoints durch die interne IT.
 
-### 4. Definition der Sicherheitsgrenzen
-- [ ] **Schwellenwerte für Autonomie:** Ab welchem Betrag (z. B. Rechnungen > 500 €) ist immer eine manuelle Freigabe erforderlich?
-- [ ] **Compliance-Ansprechpartner:** Klärung eventueller Betriebsvereinbarungen oder Freigabeprozesse durch Ihren Datenschutzbeauftragten (DSB).
+### 4. Compliance & Rechtliches
+- [ ] **AVV (Auftragsverarbeitungsvertrag):** Jarvis-Standard-AVV gegengezeichnet.
+- [ ] **Sicherheitsanforderungen:** Klärung, ob On-Premise/Private-Cloud zwingend erforderlich ist oder EU-Cloud-APIs genutzt werden können.

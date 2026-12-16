@@ -1,139 +1,142 @@
 # Arbeitsprobe: akquise-agent
 
-# Arbeitsprobe: Akquise-Vorbereitung Jarvis GmbH
-
-**Hinweis zum Rechts- und Compliance-Rahmen:**  
-Gemäß § 7 Abs. 2 Nr. 1 und 2 UWG ist unaufgeforderte elektronische Kontaktaufnahme (Kaltakquise per E-Mail) ohne vorherige ausdrückliche Einwilligung (*Opt-in*) im B2B-Bereich wettbewerbswidrig. Die folgenden Unterlagen dienen ausschließlich der internen Recherche, Dossier-Erstellung und gesetzeskonformen Vorbereitung. Es werden **keine** unautorisierten Massensendungen durchgeführt.
-
----
-
-## 1. Profil der idealen Zielkunden (ICP – Ideal Customer Profile)
-
-### Kriterienmatrix
-* **Geografie:** DACH-Region (Fokus: D)
-* **Unternehmensgröße:** 50 bis 1.000 Mitarbeitende (gehobener Mittelstand bis Scale-up)
-* **Ziel-Personas (Entscheider):**
-  * Chief Commercial Officer (CCO) / Vertriebsleitung (Head of Sales / VP Sales)
-  * Head of Business Development
-  * Geschäftsführer / CEO (bei Unternehmen bis ca. 150 MA)
-* **Kernproblem der Zielgruppe:** Hoher Zeitverlust im Vertrieb durch veraltete Lead-Daten, ineffiziente manuelle Lead-Recherche und schwache Konvertierungsraten im Outbound.
-
-### 5 Fokus-Branchen mit strategischer Begründung
-
-| Branche | Begründung & Hebel für Jarvis GmbH |
-| :--- | :--- |
-| **1. B2B-SaaS & Cloud-Solutions** | **Hoher Skalierungsdruck:** SaaS-Unternehmen sind auf planbare Pipelines angewiesen. Sie verfügen über etablierte Sales-Development-Reps (SDRs), deren Produktivität direkt an der Datenqualität der Ziel-Accounts hängt. |
-| **2. Maschinen- & Anlagenbau** | **Lange Sales-Cycles, hoher Customer Lifetime Value (CLV):** Hier zählt Tiefe vor Masse. Ein qualifiziertes Entscheider-Dossier spart Wochen an Vorbereitung; Kalt-Mailing scheitert hier regelmäßig an Gatekeepern. |
-| **3. B2B-Beratung & Professional Services** | **Akquise auf Augenhöhe nötig:** Beratungen (Management, IT, HR) können keine Standardwerbung versenden. Sie benötigen granulare Triggerevents (z. B. Führungswechsel, Expansionen), um relevant anzudocken. |
-| **4. Medizintechnik & Pharma B2B** | **Hohe Compliance- und Markteintrittsbarrieren:** Streng regulierte Ansprechpartnerprofile erfordern extrem fehlerfreie Vor-Recherche. Falsche Ansprechpartner verbrennen sofort Marktpotenzial. |
-| **5. Kontraktlogistik & Supply-Chain-Dienstleister** | **Hoher Margendruck & Verdrängungswettbewerb:** Dienstleister müssen gezielt Industrieunternehmen mit spezifischen logistischen Engpässen identifizieren; hochpräzise Account-Listen sind der Schlüssel. |
+# Arbeitsprobe: Akquise-Vorbereitung & Lead-Intelligence
+**Agentur / Absender:** Jarvis GmbH – Business Development & Intelligence  
+**Status:** Internes Arbeitsdokument (Kein externer Versand ohne Freigabe/Compliance-Prüfung)
 
 ---
 
-## 2. Drei LinkedIn-Anschreiben-Vorlagen (Kurz & Relevanz-fokussiert)
+## 1. Profil der idealen Zielkunden (ICP) für Lead-Recherche & Dossiers
 
-*Regel für alle Vorlagen: Maximal 75–90 Wörter, kein Sales-Vokabular („einzigartig“, „Synergien“, „Sparringspartner“), kein Pitch im ersten Satz.*
+Um Streuverluste zu minimieren, konzentriert sich die Lead-Recherche der Jarvis GmbH auf fünf B2B-Branchen mit hohem Customer Lifetime Value (CLV), komplexen Vertriebszyklen und hohem Bedarf an qualifizierten Marktdaten.
 
-### Variante A: Trigger- / Marktbeobachtungs-Ansatz
-> **Betreff:** Vertriebsdaten im [Branche]-Segment / Kurze Nachfrage
-> 
+### Branche 1: B2B Enterprise Software / SaaS (D-A-CH)
+* **Ziel-Rollen:** Chief Revenue Officer (CRO), VP Sales, Head of Business Development.
+* **Typische Unternehmensgröße:** 50–500 Mitarbeiter (Series A/B bis etablierter Mittelstand).
+* **Begründung:** Hoher Wachstumsdruck durch Investoren oder Marktverdrängung. Standard-Lead-Listen scheitern oft an ungenauen Technologiestacks und Buying-Center-Strukturen. Hochwertige Vorab-Dossiers verkürzen deren Sales Cycles signifikant.
+
+### Branche 2: Maschinen- und Anlagenbau (Spezial- & Sondermaschinen)
+* **Ziel-Rollen:** Vertriebsleiter, Geschäftsführer, Leiter New Business.
+* **Typische Unternehmensgröße:** 100–1.000 Mitarbeiter.
+* **Begründung:** Hohe Ticketgrößen (oft sechs- bis siebenstellig). Der Generationswechsel im Mittelstand erfordert den Übergang von reinem Beziehungsvertrieb zu methodischer digitaler Neukundengewinnung. Exakte Firmendaten über Produktionserweiterungen oder Hallenneubauten sind hier der Hebel.
+
+### Branche 3: IT-Dienstleister, Systemhäuser & Cloud-Consulting
+* **Ziel-Rollen:** Geschäftsführung, Head of Sales / Consulting.
+* **Typische Unternehmensgröße:** 30–250 Mitarbeiter.
+* **Begründung:** Starker Wettbewerb und Margendruck bei Standarddienstleistungen. Benötigen gezielten Zugang zu Unternehmen, die vor Migrationen, ERP-Wechseln oder Cyber-Security-Audits stehen.
+
+### Branche 4: Technische B2B-Personaldienstleister & Executive Search
+* **Ziel-Rollen:** Managing Director, Branch Manager, Head of Client Acquisition.
+* **Typische Unternehmensgröße:** 10–150 Mitarbeiter.
+* **Begründung:** Hohe Wechselwirkung mit dem Markt. Unternehmen suchen Mandate auf Kundenseite, nicht nur Kandidaten. Jarvis liefert Signaldaten zu expandierenden Fachabteilungen.
+
+### Branche 5: Erneuerbare Energien & Gewerbe-CleanTech (B2B)
+*(z. B. Gewerbe-Photovoltaik, Flotten-Ladeinfrastruktur, Speicherlösungen)*
+* **Ziel-Rollen:** Vertriebsleitung B2B, Head of Project Development.
+* **Typische Unternehmensgröße:** 20–300 Mitarbeiter.
+* **Begründung:** Dynamischer Markt mit extremem Zeitdruck. Zielkunden sind Betreiber großer Dach- oder Freiflächen (Logistik, Industrie). Präzise Geodaten und Eigentümerstrukturen sind erfolgskritisch.
+
+---
+
+## 2. Drei LinkedIn-Anschreiben-Vorlagen
+
+*Hinweis:* Konzipiert als kurze Kontaktanfragen oder Follow-up nach Vernetzung (max. 300–400 Zeichen). Fokus auf Augenhöhe, Verzicht auf Hype-Begriffe („Gamechanger“, „Synergien“, „10x“).
+
+### Vorlage A: Analytischer Ansatz (Fokus: Datenqualität)
+> **Betreff / Vernetzung:** Vertriebseffizienz bei [Unternehmensname]
+>
 > Hallo Herr/Frau [Nachname],
 > 
-> ich verfolge die Expansion von [Unternehmensname] im Bereich [Segment/Produkt]. 
+> die meisten B2B-Sales-Teams verlieren bis zu 30 % ihrer Zeit mit ungenauen Account-Informationen und veralteten Kontakten im Buying Center.
 > 
-> Bei vielen [Rolle des Leads]-Kollegen im Mittelstand sehen wir aktuell dasselbe Bild: Bis zu 40 % der Vertriebszeit fließt in die manuelle Recherche statt in Kundengespräche, weil gängige Datenbanken oft veraltet sind.
+> Wir bereiten für [Branche]-Unternehmen strukturierte Entscheidungsträger-Dossiers vor, bevor der erste Vertriebskontakt stattfindet. 
 > 
-> Wie validiert Ihr Team aktuell Entscheider-Profile vor dem Erstkontakt, um Streuverluste zu minimieren?
+> Lohnt sich hierzu ein kurzer Erfahrungsaustausch auf Fachebene?
 > 
 > Beste Grüße  
 > [Name]
 
 ---
 
-### Variante B: Peer-to-Peer / Prozessorientierter Ansatz
-> **Betreff:** Rechercheaufwand bei [Unternehmensname]
+### Vorlage B: Trigger-basierter Ansatz (Wachstum / Neueinstellungen)
+> **Betreff / Vernetzung:** Ausbau Ihres Vertriebsteams
 > 
 > Hallo Herr/Frau [Nachname],
 > 
-> kurze Frage zur Ausrichtung Ihres Vertriebsteams: 
+> ich habe gesehen, dass Sie aktuell Ihr Vertriebsteam bei [Unternehmensname] verstärken. 
 > 
-> Wir bereiten für Technologie-Dienstleister tagesaktuelle Account-Dossiers vor – inklusive bestätigter Rollen und Tech-Stacks. 
+> Häufig entsteht dabei der Engpass, neue Kolleginnen und Kollegen schnell mit wirklich validen Ziel-Accounts zu versorgen, ohne dass diese Tage in manuelle Recherche investieren müssen.
 > 
-> Wenn Sie für [Unternehmensname] derzeit 5–10 spezifische Ziel-Accounts analysieren lassen möchten, um Datenqualität gegen Ihren aktuellen Prozess zu testen: Wäre das ein relevanter Impuls?
+> Wir lösen diesen Recherche-Aufwand extern. Passt das aktuell in Ihre Agenda?
 > 
 > Viele Grüße  
 > [Name]
 
 ---
 
-### Variante C: Direkter Türöffner (Low-Friction)
-> **Betreff:** 5 vorqualifizierte Accounts für [Unternehmensname]
+### Vorlage C: Peer-Level-Austausch (Methodik)
+> **Betreff / Vernetzung:** Account-Recherche im [Zielsegment]
 > 
 > Hallo Herr/Frau [Nachname],
 > 
-> keine Verkaufsanfrage, sondern eine konkrete Arbeitsprobe: 
+> im Austausch mit Vertriebsleitern aus dem [Sektor des Kontakts] hören wir oft: Standard-Listen liefern zu viel Ausschuss, manuelle Recherche dauert zu lang.
 > 
-> Wir haben für Ihre Zielgruppe im Segment [Nische] 5 detaillierte Account-Profile recherchiert – inklusive geprüfter Entscheider-Ebenen und Pain-Point-Analyse. 
+> Wie lösen Sie bei [Unternehmensname] derzeit die Vorab-Qualifizierung von Zielkunden, bevor Sie in den Markt gehen?
 > 
-> Darf ich Ihnen die Übersicht als PDF unverbindlich hier im Chat zukommen lassen?
-> 
-> Gruß  
+> Beste Grüße aus [Stadt]  
 > [Name]
 
 ---
 
-## 3. Angebotstext: Kostenloser Probe-Datensatz als Türöffner
+## 3. Angebotstext für einen kostenlosen Probe-Datensatz (Türöffner)
 
-*Einsatz: Nach positiver Vor-Reaktion auf LinkedIn oder auf Anfrage via Inbound/Formular.*
+Dieser Text dient als direkte Antwort, sobald ein Lead Interesse an der Arbeitsweise signalisiert, oder als Wertangebot in einer laufenden Konversation.
 
-> **Betreff:** Ihr individueller Test-Datensatz: 5 qualifizierte B2B-Zielkunden-Dossiers
+> **Transparenzprobe: 3 qualifizierte Ziel-Dossiers für [Unternehmensname]**
+>
+> Sehr geehrte(r) Frau/Herr [Nachname],
 > 
-> Hallo Herr/Frau [Nachname],
+> anstelle von Versprechungen lassen wir Daten sprechen. 
 > 
-> valide Daten beweist man nicht durch Versprechungen, sondern an konkreten Beispielen.
+> Um zu prüfen, ob unsere Datenqualität Ihren Anforderungen entspricht, bereiten wir für Sie **3 maßgeschneiderte Account-Dossiers** aus Ihrem definierten Wunschsegment auf – vollständig kostenfrei und unverbindlich.
 > 
-> **Unser Angebot an Sie:**  
-> Nennen Sie uns **3 harte Kriterien** (z. B. Branche, Unternehmensgröße, Zielrolle) oder konkret **5 Ziel-Unternehmen**, die Sie bisher nicht erreichen konnten.
+> **Was das Probe-Dossier enthält:**
+> 1. **Unternehmensdaten:** Verifizierte Eckdaten, Technologiestack und aktuelle Geschäftssignale.
+> 2. **Buying Center Mapping:** Die 2–3 relevanten Entscheider inklusive validierter beruflicher Kontaktpunkte und Rollenprofil.
+> 3. **Kontextueller Aufhänger:** Ein konkreter Anknüpfungspunkt für Ihren Erstkontakt (z. B. Standortwechsel, Führungskräftewechsel, Technologie-Umstellung).
 > 
-> **Was Sie innerhalb von 48 Stunden erhalten:**
-> 1. **5 manuell verifizierte Entscheider-Profile** (Rolle, Verantwortungsbereich, direkter fachlicher Hintergrund).
-> 2. **Konkrete Business-Trigger** (aktuelle Projekte, Expansionen, Software-Einsatz des Zielunternehmens).
-> 3. **DSGVO-konforme Datenherkunft** (ausschließlich verifizierte Primär- und Registerquellen).
-> 
-> **Bedingungen:**
-> * Kein Vertrag, keine automatische Verlängerung.
-> * Zeitaufwand für Sie: 2 Minuten zur Übergabe der Kriterien.
-> * Sollten die Profile für Ihr Sales-Team unbrauchbar sein, löschen wir alle Vorgänge ohne Nachfassen.
-> 
-> Wenn das für Sie passt: Welche 5 Zielunternehmen stehen aktuell ganz oben auf Ihrer Liste?
+> Wenn das für Sie interessant ist: Nennen Sie mir einfach Ihre **3 Zielkriterien** (Branche, Region, Mitarbeiterzahl) – wir liefern die Datensätze innerhalb von 48 Stunden zur internen Prüfung.
 > 
 > Mit besten Grüßen  
-> [Name]  
-> *Jarvis GmbH*
+> [Name]
 
 ---
 
 ## 4. Checkliste: Einwilligung & Rechtsgrundlagen bei der B2B-Kontaktaufnahme
 
-*(Rechtsraum: Deutschland / DSGVO & UWG)*
+*Wichtig für das operative Vorgehen der Jarvis GmbH in Deutschland:*
 
-### Phase 1: Vorbereitung & Datenverarbeitung (DSGVO)
-- [ ] **Rechtsgrundlage Art. 6 Abs. 1 lit. f DSGVO prüfen:** Besteht ein berechtigtes Interesse an der Verarbeitung von öffentlich zugänglichen Business-Kontaktdaten (z. B. LinkedIn-Profil, Impressum, Handelsregister)?
-- [ ] **Interessenabwägung dokumentieren:** Überwiegen die schutzwürdigen Interessen der betroffenen Person? *(Bei rein geschäftlichen Daten von C-Level/Führungskräften im Rahmen ihrer beruflichen Funktion i. d. R. vertretbar).*
-- [ ] **Informationspflicht nach Art. 14 DSGVO:** Wenn Daten nicht direkt bei der Person erhoben werden, muss diese spätestens bei der ersten Kontaktaufnahme bzw. innerhalb eines Monats über die Datenverarbeitung informiert werden (Link zu spezifischer Datenschutzerklärung für B2B-Leads).
-- [ ] **Datensparsamkeit (Art. 5 DSGVO):** Nur berufsbezogene Kontaktdaten speichern. Keine Privatnummern, privaten Mailadressen oder sensiblen Daten gem. Art. 9 DSGVO erfassen.
+### A. E-Mail-Outreach (Kaltakquise per Mail)
+- [ ] **Absolutes Verbot beachten:** Kaltakquise per E-Mail gegenüber Unternehmen ohne vorherige ausdrückliche Einwilligung (Opt-In) ist nach **§ 7 Abs. 2 Nr. 2 UWG** wettbewerbswidrig.
+- [ ] **Ausnahme § 7 Abs. 3 UWG:** Gilt *nur* für Bestandskunden beim Verkauf ähnlicher eigener Waren/Dienstleistungen, nicht für die Neukundenakquise.
+- [ ] **Konsequenz:** Die Jarvis GmbH versendet **keine** unaufgeforderten Kalt-E-Mails. Recherche-Daten dienen ausschließlich der Vorbereitung für inbound-orientierte Maßnahmen, bestehende Beziehungen oder postalische Wege.
 
-### Phase 2: Kanalwahl & Wettbewerbsrecht (§ 7 UWG)
-- [ ] **E-Mail-Kaltakquise (Cold Emailing):**  
-  - ❌ **VERBOTEN:** Unaufgeforderte Werbe-E-Mails an geschäftliche E-Mail-Adressen ohne vorheriges ausdrückliches Opt-in (§ 7 Abs. 2 Nr. 2 UWG). Die „mutmaßliche Einwilligung“ wird von der Rechtsprechung bei Kaltakquise de facto fast nie anerkannt.
-  - ✔️ **Zulässig:** E-Mail-Kontakt nur nach Double-Opt-in (z. B. über Formular) oder bei bestehender Geschäftsbeziehung gem. § 7 Abs. 3 UWG (enge Grenzen beachten).
-- [ ] **Business-Netzwerke (LinkedIn / XING):**  
-  - ⚠️ **Rechtliche Einordnung:** Das bloße Vernetzen ist zulässig. Das Versenden von Direktwerbung in privaten InMails/Nachrichten ohne vorherige Einwilligung fällt nach ständiger BGH-Rechtsprechung ebenfalls unter den Begriff der „elektronischen Post“ gem. § 7 Abs. 2 UWG.
-  - ✔️ **Saubere Praxis:** Inhaltliche Vernetzung, dialogorientierter Austausch, kein sofortiges werbliches Angebot. Erst bei bekundetem Interesse weiterführende Unterlagen bereitstellen.
-- [ ] **Telefonakquise (Cold Calling B2B):**  
-  - ⚠️ Nur zulässig bei **mutmaßlicher Einwilligung** (§ 7 Abs. 2 Nr. 1 UWG). Hohe Anforderungen: Es muss ein konkreter, sachlicher Grund vorliegen, warum genau dieses Unternehmen an genau dieser Leistung mutmaßlich Interesse hat.
+### B. Postalischer Erstkontakt (Die rechtssichere Alternative)
+- [ ] **Rechtsgrundlage:** Adressierte B2B-Werbung per Briefpost ist grundsätzlich zulässig auf Basis berechtigter Interessen (**Art. 6 Abs. 1 lit. f DSGVO** i. V. m. § 7 UWG, da keine elektronische Post).
+- [ ] **Abgleich mit Werbewidersprüchen:** Liegt ein expliziter Widerspruch des Unternehmens/Empfängers vor? Wenn ja -> Sperrliste (Robinson-Liste / interne Blacklist).
+- [ ] **DSGVO-Informationspflicht:** Beilage oder Verweis auf Datenschutzhinweise nach **Art. 14 DSGVO** bei Erhebung von Daten Dritter.
 
-### Phase 3: Opt-Out & Dokumentationspflicht
-- [ ] **Widerspruchsmanagement (Art. 21 DSGVO):** Jede betroffene Person hat das Recht, der werblichen Ansprache jederzeit formlos zu widersprechen.
-- [ ] **Sperrliste (Blacklist):** Sobald ein Lead mitteilt, nicht mehr kontaktiert werden zu wollen, muss er unverzüglich auf eine interne Sperrliste gesetzt werden (nicht löschen, sonst droht Wiederansprache bei neuem Datensatz-Import).
-- [ ] **Löschkonzept:** Leads, die nach Ablauf einer definierten Frist (z. B. 6 Monate) nicht reagiert haben, sind aus dem aktiven CRM zu entfernen.
+### C. Kontaktaufnahme über Social-Media (z. B. LinkedIn)
+- [ ] **Plattform-Regeln beachten:** Einhaltung der LinkedIn User Agreement (kein Scraping gegen AGB, keine Automatisierungs-Bots).
+- [ ] **Rechtliche Einordnung (§ 7 UWG):** Reine Kontaktanfragen mit individueller Vorstellung und Fachbezug sind in der Praxis üblich; aggressive, werbliche Direktnachrichten ohne Einwilligung bergen jedoch Abmahnrisiken (Einordnung als elektronische Post nach BGH).
+- [ ] **Opt-Out-Möglichkeit:** Jede Kommunikation muss unverzüglich beendet werden, sobald die Gegenseite Desinteresse signalisiert.
+
+### D. Telefonischer Erstkontakt (Cold Calling)
+- [ ] **§ 7 Abs. 2 Nr. 1 UWG:** Bei B2B-Anrufen ist eine „mutmaßliche Einwilligung“ erforderlich.
+- [ ] **Strenge Auslegung:** Eine mutmaßliche Einwilligung liegt nur vor, wenn aufgrund konkreter Umstände davon auszugehen ist, dass der Angerufene dem Angebot gerade zu diesem Zeitpunkt positiv gegenübersteht (reines Brancheninteresse reicht laut Rechtsprechung meist *nicht* aus).
+- [ ] **Dokumentationspflicht:** Sachliche Gründe für das mutmaßliche Interesse vorab im Dossier schriftlich fixieren.
+
+### E. Datenschutz (DSGVO-Compliance)
+- [ ] **Rechtsgrundlage Datenverarbeitung:** Verarbeitung beruflicher Kontaktdaten ausschließlich unter Berufung auf **Art. 6 Abs. 1 lit. f DSGVO** (Interessenabwägung).
+- [ ] **Datenminimierung (Art. 5 DSGVO):** Nur berufsbezogene Kontaktdaten erfassen (Name, Position, Firmenadresse, verifizierte geschäftliche E-Mail/Telefon). Keine privaten Daten.
+- [ ] **Löschkonzept:** Unverzügliche Löschung von Datensätzen bei Widerspruch (**Art. 21 DSGVO**) sowie regelmäßige Bereinigung veralteter Dossiers.
